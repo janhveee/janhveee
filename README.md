@@ -43,5 +43,5 @@ Security & Tools:
 ---
 
 ⚡ _"60% coding, 39% wondering why it broke, 1% wondering why it suddenly works."_
-```[cite: 1]
+```
 
