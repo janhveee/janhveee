@@ -6,7 +6,7 @@
 🚀 **About Me**  
 Working through B.Tech CSE (Cyber Security) at Acropolis Institute of Technology & Research (RGPV). Most of my recent work sits around frontend builds, web security basics, and messing with cloud/LLM tools.
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="Coding gif"/>
+  <img src="https://giphy.com/gifs/too-busy-very-v-iH6ZjzyLgZSt3j0zzG" width="400" alt="Coding gif"/>
 </p>
 
 🛠️ **Tech Stack**  
