@@ -28,7 +28,7 @@ Security & Tools:
 
 🌟 **What I Do**
 - Frontend work on AI Mock Interview (MERN, Web Speech API) & HEALIXA
-- Web security training at C9Lab / Pinak Infosec (SQLi, XSS, auth flaws, recon)
+- Web security (SQLi, XSS, auth flaws, recon)
 - Google Cloud Skill Badges, Cyber Security Launchpad, Palo Alto, Cisco, NPTEL DBMS
 
 📊 **Most Used Languages**  
